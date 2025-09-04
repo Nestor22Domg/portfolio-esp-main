@@ -24,6 +24,7 @@ def process_form():
 def formulary():
 
     email = request.form.get("email")
+    email = request.form.get("not email")
     text = request.form.get("text")
     
     return render_template('index.html', email = email, text = text)
